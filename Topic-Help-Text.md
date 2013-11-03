@@ -1,0 +1,46 @@
+After the ONA13 conference, our hunch was reaffirmed: we need to present Census Reporter users with much more help understanding how the Census Bureau lays out data. We'll use these wiki pages to start gathering info about the key points which need to be made.
+
+# Structure
+
+We're planning on pages organized along the lines of our topic filters. Probably one page per filter, although maybe some will naturally come together and get merged.
+
+## Demographics
+* age
+* sex
+* race
+* seniors
+
+## Economic
+* commute
+* employment
+* health insurance
+* income
+* poverty
+* public assistance
+
+## Families
+*  children
+*  families
+*  family type
+*  fertility
+*  grandparents
+*  marital status
+*  roommates
+
+## Housing
+*  costs and value
+*  group quarters
+*  mortgage
+*  occupancy
+*  physical characteristics
+*  tenure
+
+## Social
+*  ancestry
+*  citizenship
+*  disability
+*  education
+*  language
+*  migration
+*  place of birth
+*  veterans
