@@ -1,14 +1,12 @@
 As with age and sex, Census data of all types is reported by race. However, there are a small number of tables which tabulate answers to the Census question on race.
 
-Note: census data about race is complicated. While casual language and even much reporting proceeds as if each person had exactly one race, the Census Bureau allows each person to claim up to six races in any combination. Furthermore, "hispanic/latino" is not a race, but a characteristic tracked independently.
+The primary tabulation of responses to the race question is the table **B02001**. However, **be warned**: Census data about race is complicated. While casual language and even much reporting proceeds as if each person had exactly one race, the Census Bureau allows each person to claim up to six races in any combination. Furthermore, "hispanic/latino" is not a race, but a characteristic tracked independently.
 
 If for your reporting you wish to treat 'hispanic' as a race-like category, then none of the ACS tables with codes beginning with "B02" or "C02" are useful to you. These go into various details about answers to the race question with no information about answers to the "hispanic/latino" question.
 
-For the simplest case, if you do not need to distinguish "hispanic/latino" as a race-like category, you can use the B02001 table, which provides counts of people who selected only one race for each of the six choices, as well as a count of people who selected two or more races. In 2012, about 97% of the population were estimated to be of one race alone, and less than 0.2% were estimated to be of more than two races.
+Again, for the simplest case, if you do not need to distinguish "hispanic/latino" as a race-like category, you can use the **B02001** table, which provides counts of people who selected only one race for each of the six choices, as well as a count of people who selected two or more races. In 2012, about 97% of the population were estimated to be of one race alone, and less than 0.2% were estimated to be of more than two races.
 
-The Census Bureau provides six separate tables that will give you the number of people who claimed each of the race choices "alone or in combination with one or more other races". Of course, the sum of these for a given geography will almost certainly be more than the total estimated population for that geography, so do not make the mistake of adding them.
-
-These are the six tables summarizing the number of people claiming each of the six race choices. Each table has exactly one column.
+There are six tables summarizing the number of people claiming each of the six race choices. Each table has exactly one column.
 * B02008 White Alone or in Combination With One or More Other Races
 * B02009 Black or African American Alone or in Combination With One or More Other Races
 * B02010 American Indian and Alaska Native Alone or in Combination With One or More Other Races
@@ -16,25 +14,23 @@ These are the six tables summarizing the number of people claiming each of the s
 * B02012 Native Hawaiian and Other Pacific Islander Alone or in Combination With One or More Other Races
 * B02013 Some Other Race Alone or in Combination With One or More Other Races
 
+Of course, a single person may be counted in more than one of these tables, so the sum of these for a given geography will almost certainly be more than the total estimated population for that geography. Do not make the mistake of adding them.
+
+## Details
 Finally, there are a number of "detailed" tables which can be used to find estimates of specialized populations and subgroups. However, because of sample size and privacy concerns, many of the detailed tables are only provided at the state and national level.
 
-## B02003: Detailed Race
+### B02003: Detailed Race
 This table provides estimates for all possible combinations of the six race choices. It is only available at the national level.
 
-## explain the subgroups
+### Subgroups: Choctaw and Chinese
+When considering race, the Census Bureau treat "Black" and "White" as simple "yes/no" questions. However, for the other race options, respondents can be much more specific. The ACS question on race has specific checkboxes for "Chinese," "Japanese," "Guamian," "Samoan," and others, as well as a blank where respondents can enter a race which is not already listed when checking "Other Asian" or "Other Pacific Islander."
 
-(also explain B02005 B02006 B02007 C02005 C02006 C02007 removed from ACS 2011-1 year as well as the various 'by selected grouping' options, which are offered at different resolutions in different releases
+In the 2011 American Community Survey, [the Census Bureau changed the way these responses were reported](http://www.census.gov/acs/www/data_documentation/2011_data_product_changes/). Previously, there had been tables for each of "American Indian and Alaska Native," (AIAN) "Asian," and "Native Hawaiian and other Pacific Islander" (NHPI). The tables estimated the population for people of one of these races alone in many subgroupings. With the 2011 1-year data release, those tables were discontinued, replaced by three tables with the same name but different codes, and three more tables tabulating estimates for all people specifying that race, alone or in any combination. 
 
-B02014 American Indian and Alaska Native Alone for Selected Tribal Groupings
-B02015 Asian Alone by Selected Groups
-B02016 Native Hawaiian and Other Pacific Islander Alone by Selected Groups
-B02017 American Indian and Alaska Native (AIAN) Alone or in Any Combination by Selected Tribal Groupings
-B02018 Asian Alone or in Any Combination by Selected Groups
-B02019 Native Hawaiian and Other Pacific Islander Alone or in Any Combination by Selected Groups
-C02003 Detailed Race
-C02005 C02006 C02007 C02014 American Indian and Alaska Native Alone for Selected Tribal Groupings
-C02015 Asian Alone by Selected Groups
-C02016 Native Hawaiian and Other Pacific Islander Alone by Selected Groups
+|       | race alone                                      | alone or in any combo   |
+|-------|-------------------------------------------------|-------------------------|
+| AIAN  | **B02014** (55 columns), **C02014** (9 columns) | **B02017** (54 columns) |
+| Asian | **B02015** (25 columns), **C02014** (8 columns) | **B02018** (24 columns) |
+| NHPI  | **B02016** (12 columns), **C02016** (5 columns) | **B02019** (11 columns) |
 
-)
-http://www.census.gov/acs/www/data_documentation/2011_data_product_changes/
+These tables are not available for all geographies. We're working on getting an answer for you as to why some geographies aren't tabulated for this table even though they appear elsewhere in the same ACS release.
