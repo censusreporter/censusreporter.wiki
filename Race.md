@@ -34,3 +34,5 @@ In the 2011 American Community Survey, [the Census Bureau changed the way these 
 | NHPI  | **B02016** (12 columns), **C02016** (5 columns) | **B02019** (11 columns) |
 
 These tables are not available for all geographies. We're working on getting an answer for you as to why some geographies aren't tabulated for this table even though they appear elsewhere in the same ACS release.
+
+(this also should have more explicit information about specific tables that include hispanic status but "feel like" race tables)
