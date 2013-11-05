@@ -5,8 +5,8 @@ After the ONA13 conference, our hunch was reaffirmed: we need to present Census 
 We're planning on pages organized along the lines of our topic filters. Probably one page per filter, although maybe some will naturally come together and get merged.
 
 ## Demographics
-* [age and sex](topics/age and sex)
-* [[topics/Race and Hispanic Origin]]
+* [[Age and Sex]]
+* [[Race and Hispanic Origin]]
 * seniors
 
 ## Economic
