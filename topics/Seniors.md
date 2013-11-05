@@ -36,3 +36,13 @@ The ACS has many tables providing various information about cases where grandpar
 |**B10060**|Units in Structure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
 |**B10061**|Tenure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
 |**B10063**|Households With Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Presence of Parent of Grandchildren|
+<sup>*</sup>Table **B10051** also available in racial iterations using codes **A-I**:
+* **B10051A**: White alone
+* **B10051B**: Black or African American Alone
+* **B10051C**: American Indian and Alaska Native Alone
+* **B10051D**: Asian Alone
+* **B10051E**: Native Hawaiian and Other Pacific Islander Alone
+* **B10051F**: Some Other Race Alone
+* **B10051G**: Two or More Races
+* **B10051H**: White Alone, Not Hispanic or Latino
+* **B10051I**: Hispanic or Latino
