@@ -18,24 +18,26 @@ Table **C23004** is only available in the 1- and 3-year ACS releases. It provide
 #Grandparents
 The ACS has many tables providing various information about cases where grandparents and grandchildren live together. In various combinations, these tables provide data on the grandparent's responsibility for the grandchildren, the presence of the grandchildren's parent in the home, the employment, disability, poverty and marital status of the grandparents, and information about the housing itself: how long the grandparents have lived in their home, how many housing units are in the home, and more.
 
+For all of these tables, "Grandchildren" refers to children under 18 years old.
+
 |   code   | title |
 |----------|-------|
-|**B10001**|Grandchildren Under 18 Years Living With a Grandparent Householder by Age of Grandchild|
-|**B10002**|Grandchildren Under 18 Years Living With a Grandparent Householder by Grandparent Responsibility and Presence of Parent|
-|**B10010**|Median Family Income for Families With Grandparent Householders And/or Spouses Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Presence of Parent of Grandchild|
-|**B10050**|Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren by Length of Time Responsible for Own Grandchildren for the Population 30 Years and Over|
-|**B10051<sup>†</sup>**|Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren by Presence of Parent of Grandchildren and Age of Grandparent|
-|**B10052**|Disability Status of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10053**|Nativity by Grandparents Responsible for Own Grandchildren Under 18 Years by Age of Grandparent|
-|**B10054**|Language and Ability to Speak English of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10055**|Disability Status of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10056**|Sex of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10057**|Marital Status by Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10058**|Employment Status of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10059**|Poverty Status in the Past 12 Months of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10060**|Units in Structure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10061**|Tenure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
-|**B10063**|Households With Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Presence of Parent of Grandchildren|
+|**B10001**|Grandchildren Living With a Grandparent Householder by Age of Grandchild|
+|**B10002**|Grandchildren Living With a Grandparent Householder by Grandparent Responsibility and Presence of Parent|
+|**B10010**|Median Family Income for Families With Grandparent Householders And/or Spouses Living With Own Grandchildren by Responsibility for Own Grandchildren and Presence of Parent of Grandchild|
+|**B10050**|Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren by Length of Time Responsible for Own Grandchildren for the Population 30 Years and Over|
+|**B10051<sup>†</sup>**|Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren by Presence of Parent of Grandchildren and Age of Grandparent|
+|**B10052**|Disability Status of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10053**|Nativity by Grandparents Responsible for Own Grandchildren by Age of Grandparent|
+|**B10054**|Language and Ability to Speak English of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10055**|Disability Status of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10056**|Sex of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10057**|Marital Status by Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10058**|Employment Status of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10059**|Poverty Status in the Past 12 Months of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10060**|Units in Structure of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10061**|Tenure of Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Age of Grandparent|
+|**B10063**|Households With Grandparents Living With Own Grandchildren by Responsibility for Own Grandchildren and Presence of Parent of Grandchildren|
 <sup>†</sup>Table **B10051** also available in racial iterations using codes **A-I**:
 * **B10051A**: White alone
 * **B10051B**: Black or African American Alone
