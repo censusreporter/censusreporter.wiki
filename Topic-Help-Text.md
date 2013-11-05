@@ -6,7 +6,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 
 ## Demographics
 * [age and sex](age and sex)
-* [Race and Hispanic Origin]
+* [[Race and Hispanic Origin]]
 * seniors
 
 ## Economic
