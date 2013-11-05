@@ -24,7 +24,7 @@ The ACS has many tables providing various information about cases where grandpar
 |**B10002**|Grandchildren Under 18 Years Living With a Grandparent Householder by Grandparent Responsibility and Presence of Parent|
 |**B10010**|Median Family Income for Families With Grandparent Householders And/or Spouses Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Presence of Parent of Grandchild|
 |**B10050**|Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren by Length of Time Responsible for Own Grandchildren for the Population 30 Years and Over|
-|**B10051***|Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren by Presence of Parent of Grandchildren and Age of Grandparent|
+|**B10051<sup>†</sup>**|Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren by Presence of Parent of Grandchildren and Age of Grandparent|
 |**B10052**|Disability Status of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
 |**B10053**|Nativity by Grandparents Responsible for Own Grandchildren Under 18 Years by Age of Grandparent|
 |**B10054**|Language and Ability to Speak English of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
@@ -36,7 +36,7 @@ The ACS has many tables providing various information about cases where grandpar
 |**B10060**|Units in Structure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
 |**B10061**|Tenure of Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Age of Grandparent|
 |**B10063**|Households With Grandparents Living With Own Grandchildren Under 18 Years by Responsibility for Own Grandchildren and Presence of Parent of Grandchildren|
-<sup>*</sup>Table **B10051** also available in racial iterations using codes **A-I**:
+<sup>†</sup>Table **B10051** also available in racial iterations using codes **A-I**:
 * **B10051A**: White alone
 * **B10051B**: Black or African American Alone
 * **B10051C**: American Indian and Alaska Native Alone
