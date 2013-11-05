@@ -7,7 +7,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 ## Demographics
 * [[Age and Sex]]
 * [[Race and Hispanic Origin]]
-* seniors
+* [[Seniors]]
 
 ## Economic
 * commute
