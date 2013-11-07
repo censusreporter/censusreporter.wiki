@@ -22,7 +22,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 *  families
 *  family type
 *  fertility
-*  grandparents
+*  [Grandparents](Seniors#grandparents)
 *  marital status
 *  roommates
 
