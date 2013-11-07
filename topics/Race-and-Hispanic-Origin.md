@@ -33,3 +33,8 @@ In the 2011 American Community Survey, [the Census Bureau changed the way these 
 | Asian    | **B02015** (25 columns), **C02014** (8 columns)  | **B02018** (24 columns) |
 | NHPI     | **B02016** (12 columns), **C02016** (5 columns)  | **B02019** (11 columns) |
 | Hispanic | **B03001** (31 columns), **C03001** (10 columns) | n/a                     |
+
+### ACS Questions
+* ACS questions about [race](http://www.census.gov/acs/www/Downloads/QbyQfact/race.pdf) (PDF)
+* ACS questions about [hispanic origin](http://www.census.gov/acs/www/Downloads/QbyQfact/hispanic.pdf) (PDF)
+

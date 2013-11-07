@@ -48,3 +48,8 @@ For all of these tables, "Grandchildren" refers to children under 18 years old.
 * **B10051G**: Two or More Races
 * **B10051H**: White Alone, Not Hispanic or Latino
 * **B10051I**: Hispanic or Latino
+
+### ACS Questions
+* ACS questions about [age](http://www.census.gov/acs/www/Downloads/QbyQfact/age.pdf) (PDF)
+* ACS questions about [grandparents as caregivers](http://www.census.gov/acs/www/Downloads/QbyQfact/grandparents.pdf) (PDF)
+
