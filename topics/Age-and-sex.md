@@ -58,3 +58,7 @@ These nine tables have values for the total population for the geography, and th
 |C01001G|Sex by Age (Two or More Races)|
 |C01001H|Sex by Age (White Alone, Not Hispanic or Latino)|
 |C01001I|Sex by Age (Hispanic or Latino)|
+
+### ACS Questions
+* Question 4 on the ACS asks about [age](age.pdf) ![PDF](pdficon.gif)
+* Question 5 on the ACS asks about [sex](sex.pdf) ![PDF](pdficon.gif)
