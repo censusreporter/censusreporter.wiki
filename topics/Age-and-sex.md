@@ -60,5 +60,6 @@ These nine tables have values for the total population for the geography, and th
 |C01001I|Sex by Age (Hispanic or Latino)|
 
 ### ACS Questions
-* Question 4 on the ACS asks about [age](age.pdf) ![PDF](pdficon.gif)
-* Question 5 on the ACS asks about [sex](sex.pdf) ![PDF](pdficon.gif)
+* Question 4 on the ACS asks about [age](http://www.census.gov/acs/www/Downloads/QbyQfact/age.pdf) (PDF)
+* Question 5 on the ACS asks about [sex](http://www.census.gov/acs/www/Downloads/QbyQfact/sex.pdf) (PDF)
+
