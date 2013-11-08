@@ -1,4 +1,4 @@
-Of course, Census data about [age](Age and Sex) can be used to understand senior citizen populations. However, there are a small number of Census tables which are focused on data about older Americans.
+In addition to basic Census data about [age](Age and Sex), there are a small number of Census tables which focus directly on data about older Americans.
 
 It is more trouble than you might guess to get a simple count of the number of people 65 and older in a geography. The most direct route is to take a table which has a universe 'Population 65 Years and Over' and use the value from the first (total) column. As of the 2012 ACS releases, the preferred table for this is **B09020**. This table was introduced in 2008 to replace **B09017**, and with the 2012 release, **B09020** is available in all of the 1-, 3- and 5-year releases.
 
@@ -14,6 +14,8 @@ Table **B11007** counts households instead of individual people. It is another w
 Use table **B23004** for detailed information on working senior citizens. Data is broken down by age (65-74 years old and 75 and older), and whether they worked in the previous 12 months before completing the survey, whether they were still working or unemployed.
 
 Table **C23004** is only available in the 1- and 3-year ACS releases. It provides a simpler view of this data, with no age breakdown and then whether the person was working or trying to work at the time of completing the survey, retired, or long-term unemployed.
+
+(Maybe mention the **C23002** tables which )
 
 #Grandparents
 The ACS has many tables providing various information about cases where grandparents and grandchildren live together. In various combinations, these tables provide data on the grandparent's responsibility for the grandchildren, the presence of the grandchildren's parent in the home, the employment, disability, poverty and marital status of the grandparents, and information about the housing itself: how long the grandparents have lived in their home, how many housing units are in the home, and more.
