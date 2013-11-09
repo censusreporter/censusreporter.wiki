@@ -11,7 +11,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 
 ## Economic
 * commute
-* employment
+* [[Employment]]
 * health insurance
 * income
 * poverty
@@ -43,3 +43,4 @@ We're planning on pages organized along the lines of our topic filters. Probably
 *  migration
 *  place of birth
 *  veterans
+
