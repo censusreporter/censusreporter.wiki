@@ -116,6 +116,7 @@ Below is a summary of all the tables that the Census Bureau includes in the "Ind
 | **B24124<sup>∫</sup>** |Detailed Occupation (Full-time, Year-round)|
 | **B24125<sup>∫</sup>** |Detailed Occupation (Full-time, Year-round, Male only)|
 | **B24126<sup>∫</sup>** |Detailed Occupation (Full-time, Year-round, Female only)|
+
 <sup>†</sup>Tables **B24010** and **C24010** also available in racial iterations using codes **A-I**:
 * **B24010A,C24010A**: White alone
 * **B24010B,C24010B**: Black or African American Alone
@@ -126,10 +127,12 @@ Below is a summary of all the tables that the Census Bureau includes in the "Ind
 * **B24010G,C24010G**: Two or More Races
 * **B24010H,C24010H**: White Alone, Not Hispanic or Latino
 * **B24010I,C24010I**: Hispanic or Latino
+
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.
+
 <sup>∫</sup>Detailed occupation tables only available at the national level.
 
- ### ACS Questions
+### ACS Questions
  * ACS questions about [labor force status](http://www.census.gov/acs/www/Downloads/QbyQfact/labor.pdf) (PDF)
  * ACS questions about [work status](http://www.census.gov/acs/www/Downloads/QbyQfact/work_status.pdf) (PDF)
  * ACS questions about [class of worker, industry and occupation](http://www.census.gov/acs/www/Downloads/QbyQfact/worker.pdf) (PDF)
