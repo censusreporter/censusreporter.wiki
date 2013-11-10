@@ -3,7 +3,10 @@ The Census Bureau asks a number of questions about whether individuals are emplo
 # Should I use American Community Survey data for this?
 Note that the ACS is only one Census product about employment, and may not always be the best for your purposes. Another source of data about the labor force is the [Current Population Survey, or CPS](http://www.bls.gov/cps/). The CPS is the official source of employment statistics that make for monthly news pegs (the "jobs numbers"). Simplistically, the CPS is better for timely data (it's reported monthly), is better for change over time (data has been collected for much longer than the ACS) and is a survey directly targeted at information about employment; meanwhile, the ACS data can be found for smaller geographies, and is more readily comparable to non-employment statistics. 
 
+The Census Bureau also partners with the U.S. states to produce the [Longitudinal Employer–Household Dynamics (LEHD)](http://www.census.gov/ces/dataproducts/lehddata.html) data. Compared to the ACS, this data provides more direct information on changes in the workforce (hiring, quits and layoffs), and can also give insight into commuting flows.
+
 * For a general introduction to using the CPS for journalism, watch [this presentation by New York Times reporter Rob Gebeloff](http://cronkite.asu.edu/census2010#cas). 
+* For a general introduction to using the LEHD data for journalism, watch [this presentation by USA Today reporter Paul Overberg](http://cronkite.asu.edu/census2010#lehd). 
 * For a detailed explanation of the differences between the two surveys, see this [Census Bureau report](http://www.census.gov/people/laborforce/publications/ACS-CPS_Comparison_Report.pdf).
 
 ## Employment Status

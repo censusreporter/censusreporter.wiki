@@ -10,7 +10,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 * [[Seniors]]
 
 ## Economic
-* commute
+* [[Commute]]
 * [[Employment]]
 * health insurance
 * income
