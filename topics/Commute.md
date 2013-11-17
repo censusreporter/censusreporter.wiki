@@ -5,7 +5,6 @@ The ACS asks questions about where Americans work, how they get to work, and how
 
 * For a general introduction to using the LEHD data for journalism, watch [this presentation by USA Today reporter Paul Overberg](http://cronkite.asu.edu/census2010#lehd). 
 
-## Means of transportation to work
 
 ## Travel time for work
 
@@ -42,6 +41,94 @@ Tables about place of work can be used to determine to some extent how far peopl
 | **B08017<sup>‡</sup>** | Place of Work for Workers 16 Years and Over--Micropolitan Statistical Area Level                                                    |
 | **B08018<sup>‡</sup>** | Place of Work for Workers 16 Years and Over--not Metropolitan or Micropolitan Statistical Area Level                                |
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.
+
+## Means of transportation to work
+
+At first glance, there appear to be a surprising number of tables about how Americans get to work. Note that this is partially because
+for most cross-tabulations, there are two versions of the table: one where the numbers represent people **living**
+in the selected geography, and another which represents people **working** in the selected geography. 
+
+Here are the basic answers available about means of transportation to work. In some tables, some of these answers are collapsed into fewer rows.
+
+<ul>   
+    <li>Car, truck, or van:
+    <ul>
+    <li>Drove alone</li>
+     <li>Carpooled
+     <ul>
+       <li>In 2-person carpool</li>
+       <li>In 3-person carpool</li>
+       <li>In 4-or-more-person carpool</li>
+     </ul>
+     </li>
+    </ul>
+    </li>
+    <li>
+   Public transportation (excluding taxicab):
+   <ul>
+    <li>Bus or trolley bus</li>
+    <li>Streetcar or trolley car (carro publico in Puerto Rico)</li>
+    <li>Subway or elevated</li>
+    <li>Railroad</li>
+    <li>Ferryboat</li>
+   </ul>
+    </li>
+   <li>Bicycle</li>
+   <li>Walked</li>
+   <li>Taxicab, motorcycle, or other means</li>
+   <li>Worked at home</li>
+</ul>
+
+| code                   | Title                                          | 
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| **B08006<sup>‡</sup>** | Sex of Workers by Means of Transportation to Work |
+| **B08101<sup>‡</sup>** | Means of Transportation to Work by Age |
+| **B08103** | Median Age by Means of Transportation to Work |
+| **B08105<sup>†‡</sup>** | Means of Transportation to Work (only in racial iterations, no combined table) |
+| **B08111<sup>‡</sup>** | Means of Transportation to Work by Citizenship Status |
+| **B08113<sup>‡</sup>** | Means of Transportation to Work by Language Spoken at Home and Ability to Speak English |
+| **B08119<sup>‡</sup>** | Means of Transportation to Work by Workers' Earnings |
+| **B08121** | Median Earnings by Means of Transportation to Work |
+| **B08122<sup>‡</sup>** | Means of Transportation to Work by Poverty Status in the Past 12 Months |
+| **B08124<sup>‡</sup>** | Means of Transportation to Work by Occupation |
+| **B08126<sup>‡</sup>** | Means of Transportation to Work by Industry |
+| **B08128<sup>‡</sup>** | Means of Transportation to Work by Class of Worker |
+| **B08130<sup>‡</sup>** | Means of Transportation to Work by Place of Work--State and County Level |
+| **B08132<sup>‡</sup>** | Means of Transportation to Work by Time Leaving Home to Go to Work |
+| **B08134<sup>‡</sup>** | Means of Transportation to Work by Travel Time to Work |
+| **B08136<sup>‡</sup>** | Aggregate Travel Time to Work (In Minutes) of Workers by Means of Transportation to Work |
+| **B08137<sup>‡</sup>** | Means of Transportation to Work by Tenure |
+| **B08141<sup>‡</sup>** | Means of Transportation to Work by Vehicles Available |
+| **B08301<sup>‡</sup>** | Means of Transportation to Work |
+| **B08406<sup>‡</sup>** | Sex of Workers by Means of Transportation to Work for Workplace Geography |
+| **B08501<sup>‡</sup>** | Means of Transportation to Work by Age for Workplace Geography |
+| **B08503** | Median Age by Means of Transportation to Work for Workplace Geography |
+| **B08505<sup>†‡</sup>** | Means of Transportation to Work for Workplace Geography (only in racial iterations, no combined table) |
+| **B08511<sup>‡</sup>** | Means of Transportation to Work by Citizenship Status for Workplace Geography |
+| **B08513<sup>‡</sup>** | Means of Transportation to Work by Language Spoken at Home and Ability to Speak English for Workplace Geography |
+| **B08519<sup>‡</sup>** | Means of Transportation to Work by Workers' Earnings for Workplace Geography |
+| **B08521** | Median Earnings by Means of Transportation to Work for Workplace Geography |
+| **B08522<sup>‡</sup>** | Means of Transportation to Work by Poverty Status in the Past 12 Months for Workplace Geography |
+| **B08524<sup>‡</sup>** | Means of Transportation to Work by Occupation for Workplace Geography |
+| **B08526<sup>‡</sup>** | Means of Transportation to Work by Industry for Workplace Geography |
+| **B08528<sup>‡</sup>** | Means of Transportation to Work by Class of Worker for Workplace Geography |
+| **B08532<sup>‡</sup>** | Means of Transportation to Work by Time Arriving at Work From Home for Workplace Geography |
+| **B08534<sup>‡</sup>** | Means of Transportation to Work by Travel Time to Work for Workplace Geography |
+| **B08536<sup>‡</sup>** | Aggregate Travel Time to Work (In Minutes) of Workers by Means of Transportation to Work for Workplace Geography |
+| **B08537<sup>‡</sup>** | Means of Transportation to Work by Tenure for Workplace Geography |
+| **B08541<sup>‡</sup>** | Means of Transportation to Work by Vehicles Available for Workplace Geography |
+| **B08601<sup>‡</sup>** | Means of Transportation to Work for Workplace Geography |
+<sup>†</sup>Tables **B08105**, **C08105**, **B08505**, and **C08505** only available in racial iterations using codes **A-I**:
+* **B08105A,C08105A,B08505A,C08505A**: White alone
+* **B08105B,C08105B,B08505B,C08505B**: Black or African American Alone
+* **B08105C,C08105C,B08505C,C08505C**: American Indian and Alaska Native Alone
+* **B08105D,C08105D,B08505D,C08505D**: Asian Alone
+* **B08105E,C08105E,B08505E,C08505E**: Native Hawaiian and Other Pacific Islander Alone
+* **B08105F,C08105F,B08505F,C08505F**: Some Other Race Alone
+* **B08105G,C08105G,B08505G,C08505G**: Two or More Races
+* **B08105H,C08105H,B08505H,C08505H**: White Alone, Not Hispanic or Latino
+* **B08105I,C08105I,B08505I,C08505I**: Hispanic or Latino
+<sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.  
 
 
 ### ACS Questions
