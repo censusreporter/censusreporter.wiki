@@ -7,8 +7,6 @@ The simplest source for data about coverage is table **C27001**. This table has 
 
 Tables **B27002/C27002** through **B27009/C27009** are structured indentically, but only count specific types of coverage. There are no racial iterations for these tables.
 
-
-
 | code                   | Title                                          | 
 |------------|------------------------------------------------------------|
 | **B27001<sup>†‡</sup>** | Health Insurance Coverage Status by Sex by Age |
@@ -45,3 +43,6 @@ Tables **B27002/C27002** through **B27009/C27009** are structured indentically, 
 * **B27001H,C27001H**: White Alone, Not Hispanic or Latino
 * **B27001I,C27001I**: Hispanic or Latino
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.  
+
+### ACS Question
+ * ACS question about [health insurance](http://www.census.gov/acs/www/Downloads/QbyQfact/health_insurance.pdf) (PDF)
