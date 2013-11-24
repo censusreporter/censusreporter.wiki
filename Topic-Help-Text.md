@@ -13,7 +13,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 * [[Commute]]
 * [[Employment]]
 * [[Health Insurance]]
-* income
+* [[Income]]
 * poverty
 * public assistance
 
