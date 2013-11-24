@@ -12,7 +12,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 ## Economic
 * [[Commute]]
 * [[Employment]]
-* health insurance
+* [[Health Insurance]]
 * income
 * poverty
 * public assistance
@@ -44,3 +44,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 *  place of birth
 *  veterans
 
+## Other topics
+* Same-sex couples
+* A glossary?
+* Reference materials: Summary-level list, gazetteer, tallies, [code lists](http://www.census.gov/acs/www/Downloads/data_documentation/CodeLists/2012_ACS_Code_Lists.pdf), [survey changes](http://www.census.gov/acs/www/data_documentation/2012_data_product_changes/)
