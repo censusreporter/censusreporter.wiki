@@ -15,10 +15,10 @@ We're planning on pages organized along the lines of our topic filters. Probably
 * [[Health Insurance]]
 * [[Income]]
 * [[Poverty]]
-* public assistance
+* [[Public Assistance]]
 
 ## Families
-*  children
+*  [[Children]]
 *  families
 *  family type
 *  fertility
