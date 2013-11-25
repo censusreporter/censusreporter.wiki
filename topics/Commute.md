@@ -118,7 +118,7 @@ Here are the basic answers available about means of transportation to work. In s
 | **B08537<sup>‡</sup>** | Means of Transportation to Work by Tenure for Workplace Geography |
 | **B08541<sup>‡</sup>** | Means of Transportation to Work by Vehicles Available for Workplace Geography |
 | **B08601<sup>‡</sup>** | Means of Transportation to Work for Workplace Geography |
-<sup>†</sup>Tables **B08105**, **C08105**, **B08505**, and **C08505** only available in racial iterations using codes **A-I**:
+<sup>†</sup>Tables **B08105**, **C08105**, **B08505**, and **C08505** also available in racial iterations using codes **A-I**:
 * **B08105A,C08105A,B08505A,C08505A**: White alone
 * **B08105B,C08105B,B08505B,C08505B**: Black or African American Alone
 * **B08105C,C08105C,B08505C,C08505C**: American Indian and Alaska Native Alone
