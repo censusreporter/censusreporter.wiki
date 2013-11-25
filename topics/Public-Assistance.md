@@ -13,6 +13,7 @@
 | **B22010** | Receipt of Food Stamps/SNAP in the Past 12 Months by Disability Status for Households |
 
 <sup>†</sup>Table **only** available in racial iterations (there is no **B22005**); add a letter **A-I** to get the racial sub-table:
+
     * **A**: White alone
     * **B**: Black or African American Alone
     * **C**: American Indian and Alaska Native Alone
