@@ -14,7 +14,7 @@ We're planning on pages organized along the lines of our topic filters. Probably
 * [[Employment]]
 * [[Health Insurance]]
 * [[Income]]
-* poverty
+* [[Poverty]]
 * public assistance
 
 ## Families
