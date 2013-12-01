@@ -1,12 +1,14 @@
-After the ONA13 conference, our hunch was reaffirmed: we need to present Census Reporter users with much more help understanding how the Census Bureau lays out data. We'll use these wiki pages to start gathering info about the key points which need to be made.
+The ACS provides data in well over a thousand tables, so it can be mind-numbing when its first encountered. However, when you understand a few things about it, it becomes much less daunting.
 
-# About this Help Text
+First, it's important to understand that many of those tables are variations on a single core idea. We use the word "tabulation" to describe that core idea: a set of factors by which data counts are divided. Those factors are either questions asked on the survey or values derived from responses to those questions.
 
-The Census Bureau has lots of great documentation about the [American Community Survey](http://www.census.gov/acs/www/). We're using these pages to try to give journalists
+Thinking about it this way, there are only 620 tabulations in the ACS, and over one hundred of those are technical tables which you will consult only in very special cases. 
 
-Throughout these pages, we use the term "tabulation" to refer to the essential components of a data table. There are sometimes multiple ACS tables for a single tabulation, but when you're just learning what's available, listing all of those tables is clutter.
+Census Reporter tags these 500-some tabulations with one or more topics. In our [comparison builder](http://censusreporter.org/compare) interface, you can use these tags to reduce the number of tables you need to look at. 
 
-The "components" of the table usually basically respond to the answer to a question on the ACS, or sometimes a value derived from answers to a question.
+We identify tabulations with the code of the central table. These codes always begin with the letter 'B' followed
+
+The rest of this page is an index to further information about what actual data is available in the various topics.
 
 ## Demographics
 * [[Age and Sex]]
@@ -45,7 +47,7 @@ The "components" of the table usually basically respond to the answer to a quest
 *  disability
 *  education
 *  language
-*  migration
+*  [[Migration]]
 *  place of birth
 *  veterans
 
