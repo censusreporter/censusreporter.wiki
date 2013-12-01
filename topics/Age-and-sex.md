@@ -6,58 +6,27 @@ Note: do not substitute the word 'gender' for 'sex'. Census Bureau specifically 
 * **B01002** - Median Age: provides the estimated median age for all people in the given geography, and then also for males and females separately.
 * **B01003** - Total population: a single column with the estimated total population for the geography. This value is the same as the first column of B01001 for a given geography.
 
-As with many Census tables, some of these are available broken down also by race. The **B01001** and **B01002** tables are available in nine iterations each. Throughout the census, tables in this pattern use the same letter to designate the same racial/ethnic subgroup. Add the letter to the base table code to get the racial subtable (e.g. **B01001B**, **B01002D**)
-* **A**: White alone
-* **B**: Black or African American Alone
-* **C**: American Indian and Alaska Native Alone
-* **D**: Asian Alone
-* **E**: Native Hawaiian and Other Pacific Islander Alone
-* **F**: Some Other Race Alone
-* **G**: Two or More Races
-* **H**: White Alone, Not Hispanic or Latino
-* **I**: Hispanic or Latino
+| code       | Title                                      |
+|------------|--------------------------------------------|
+| **B01001<sup>†‡</sup>** | Sex by Age |
+| **B01002<sup>†</sup>** | Median Age by Sex |
+| **B01003** | Total Population |
 
-Finally, for the ACS-1 year and ACS-3 year releases, there is one series of "compressed" age-sex tables which collapse the age buckets from B01001 into just three groups. These tables are only provided in racial subtables: there is no C01001 but there are nine tables, **C01001A** through **C01001I**
+<sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
+    * **A**: White alone
+    * **B**: Black or African American Alone
+    * **C**: American Indian and Alaska Native Alone
+    * **D**: Asian Alone
+    * **E**: Native Hawaiian and Other Pacific Isla
+    * **F**: Some Other Race Alone
+    * **G**: Two or More Races
+    * **H**: White Alone, Not Hispanic or Latino
+    * **I**: Hispanic or Latino
+<sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code. **Note:** There is no table **C01001**.
 
-These nine tables have values for the total population for the geography, and then for each of male and female:
-* under 18 years
-* 18 to 64 years
-* 65 and older
+## Age and Sex elsewhere in the American Community Survey
 
-
-### Complete List of "Age-Sex" tables (**01**)
-|Code|Title|
-|----|-----|
-|B01001|Sex by Age|
-|B01001A|Sex by Age (White Alone)|
-|B01001B|Sex by Age (Black or African American Alone)|
-|B01001C|Sex by Age (American Indian and Alaska Native Alone)|
-|B01001D|Sex by Age (Asian Alone)|
-|B01001E|Sex by Age (Native Hawaiian and Other Pacific Islander Alone)|
-|B01001F|Sex by Age (Some Other Race Alone)|
-|B01001G|Sex by Age (Two or More Races)|
-|B01001H|Sex by Age (White Alone, Not Hispanic or Latino)|
-|B01001I|Sex by Age (Hispanic or Latino)|
-|B01002|Median Age by Sex|
-|B01002A|Median Age by Sex (White Alone)|
-|B01002B|Median Age by Sex (Black or African American Alone)|
-|B01002C|Median Age by Sex (American Indian and Alaska Native)|
-|B01002D|Median Age by Sex (Asian Alone)|
-|B01002E|Median Age by Sex (Native Hawaiian and Other Pacific Islander Alone)|
-|B01002F|Median Age by Sex (Some Other Race Alone)|
-|B01002G|Median Age by Sex (Two or More Races)|
-|B01002H|Median Age by Sex (White Alone, Not Hispanic or Latino)|
-|B01002I|Median Age by Sex (Hispanic or Latino)|
-|B01003|Total Population|
-|C01001A|Sex by Age (White Alone)|
-|C01001B|Sex by Age (Black or African American Alone)|
-|C01001C|Sex by Age (American Indian and Alaska Native Alone)|
-|C01001D|Sex by Age (Asian Alone)|
-|C01001E|Sex by Age (Native Hawaiian and Other Pacific Islander Alone)|
-|C01001F|Sex by Age (Some Other Race Alone)|
-|C01001G|Sex by Age (Two or More Races)|
-|C01001H|Sex by Age (White Alone, Not Hispanic or Latino)|
-|C01001I|Sex by Age (Hispanic or Latino)|
+Hundreds of ACS tables are tabulated by age and sex. so it's not worth listing them all here. If you are looking for a table and it has what you want, but is also split by age and sex, you may have some of your own work to do. These tables always have the total in the first column, so you may just want that and disregard the tabulations. There are also usually columns for all male and all female, but if you want to count by age and not by sex, you will have to sum those values. 
 
 ### ACS Questions
 * ACS questions about [age](http://www.census.gov/acs/www/Downloads/QbyQfact/age.pdf) (PDF)
