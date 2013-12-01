@@ -12,7 +12,7 @@ In general, geographic mobility breaks down into these groups:
 * Moved from different state
 * Moved from abroad
 
-These, then are broken into:
+These, then are broken into (in separate tables):
 
 * Age in five-year buckets, or median age
 * Sex
@@ -23,9 +23,8 @@ These, then are broken into:
 * Poverty status
 * Tenure, or length of time living at the same house
 
-There are a small number of tables which support analysis for different kinds of mobility, such as in and out of regions, metropolitan areas, states and counties.
+There are also a small number of tables which support analysis for different kinds of mobility, such as in and out of regions, metropolitan areas, states and counties.
 
-One table easy to miss in this is **B07101** "Movers Between Regions". For each of the four main regions of the US, this table indicates the number of non-movers as well as those who moved within the same state and those who came to this region from another region, from Puerto Rico, from the other US Island Areas, or from abroad.
 
 
 | code       | Title                                      |
