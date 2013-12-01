@@ -10,7 +10,7 @@ Census Reporter is a project by journalists for journalists. We've been asking o
 
 ## Getting Familiar with the ACS
 
-it's big, complicated, we want to make it simpler. We'll give you some idea about how the Census thinks about [[geography]] and also help translate your questions into [[topics|Topic Help Text]] that the Census Bureau uses, and connect that to the specific [questions](Survey Questions) they ask.
+it's big, complicated, we want to make it simpler. We'll give you some idea about how the Census thinks about [[geography]] and also help translate your questions into [[topics|Topic Help Text]] that the Census Bureau uses, and connect that to the specific [[questions|Survey Questions]] they ask.
 
 ## Geography
 
