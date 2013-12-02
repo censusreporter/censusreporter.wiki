@@ -14,15 +14,15 @@
 
 <sup>†</sup>Table **only** available in racial iterations (there is no **B22005**); add a letter **A-I** to get the racial sub-table:
 
-    * **A**: White alone
-    * **B**: Black or African American Alone
-    * **C**: American Indian and Alaska Native Alone
-    * **D**: Asian Alone
-    * **E**: Native Hawaiian and Other Pacific Isla
-    * **F**: Some Other Race Alone
-    * **G**: Two or More Races
-    * **H**: White Alone, Not Hispanic or Latino
-    * **I**: Hispanic or Latino
+* **A**: White alone
+* **B**: Black or African American Alone
+* **C**: American Indian and Alaska Native Alone
+* **D**: Asian Alone
+* **E**: Native Hawaiian and Other Pacific Isla
+* **F**: Some Other Race Alone
+* **G**: Two or More Races
+* **H**: White Alone, Not Hispanic or Latino
+* **I**: Hispanic or Latino
 
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.
 
