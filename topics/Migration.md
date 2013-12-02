@@ -29,33 +29,33 @@ There are also a small number of tables which support analysis for different kin
 
 | code       | Title                                      |
 |------------|--------------------------------------------|
-| **B07001<sup>‡§</sup>** | Geographical Mobility in the Past Year by Age for Current Residence |
-| **B07002<sup>§</sup>** | Median Age by Geographical Mobility in the Past Year for Current Residence |
-| **B07003<sup>§</sup>** | Geographical Mobility in the Past Year by Sex for Current Residence |
-| **B07004<sup>†§ª</sup>** | Geographical Mobility in the Past Year (for racial iteration) for Current Residence |
-| **B07007<sup>§</sup>** | Geographical Mobility in the Past Year by Citizenship Status for Current Residence |
-| **B07008<sup>‡§</sup>** | Geographical Mobility in the Past Year by Marital Status for Current Residence |
-| **B07009<sup>§</sup>** | Geographical Mobility in the Past Year by Educational Attainment for Current Residence |
-| **B07010<sup>§</sup>** | Geographical Mobility in the Past Year by Individual Income in the Past 12 Months (In 2012 Inflation-adjusted Dollars) for Current Residence |
-| **B07011<sup>§</sup>** | Median Income in the Past 12 Months (In 2012 Inflation-adjusted Dollars) by Geographical Mobility in the Past Year for Current Residence |
-| **B07012<sup>§</sup>** | Geographical Mobility in the Past Year by Poverty Status in the Past 12 Months for Current Residence |
-| **B07013<sup>§</sup>** | Geographical Mobility in the Past Year by Tenure for Current Residence |
+| **B07001<sup>‡§</sup>** | Geographical Mobility by Age — Current Residence |
+| **B07002<sup>§</sup>** | Median Age by Geographical Mobility — Current Residence |
+| **B07003<sup>§</sup>** | Geographical Mobility by Sex — Current Residence |
+| **B07004<sup>†§ª</sup>** | Geographical Mobility (for racial iteration) — Current Residence |
+| **B07007<sup>§</sup>** | Geographical Mobility by Citizenship — Current Residence |
+| **B07008<sup>‡§</sup>** | Geographical Mobility by Marital Status — Current Residence |
+| **B07009<sup>§</sup>** | Geographical Mobility by Educational Attainment — Current Residence |
+| **B07010<sup>§</sup>** | Geographical Mobility by Individual Income — Current Residence |
+| **B07011<sup>§</sup>** | Median Income by Geographical Mobility — Current Residence |
+| **B07012<sup>§</sup>** | Geographical Mobility by Poverty Status — Current Residence |
+| **B07013<sup>§</sup>** | Geographical Mobility by Tenure — Current Residence |
 | **B07101** | Movers Between Regions |
-| **B07201<sup>‡§</sup>** | Geographical Mobility in the Past Year for Current Residence--Metropolitan Statistical Area Level |
-| **B07202<sup>‡§</sup>** | Geographical Mobility in the Past Year for Current Residence--Micropolitan Statistical Area Level |
-| **B07203<sup>‡§</sup>** | Geographical Mobility in the Past Year for Current Residence--not Metropolitan or Micropolitan Statistical Area Level |
-| **B07204<sup>‡§</sup>** | Geographical Mobility in the Past Year for Current Residence--State, County and Place Level |
-| **B07401<sup>‡§</sup>** | Geographical Mobility in the Past Year by Age for Residence 1 Year Ago |
-| **B07402<sup>§</sup>** | Median Age by Geographical Mobility in the Past Year for Residence 1 Year Ago |
-| **B07403<sup>§</sup>** | Geographical Mobility in the Past Year by Sex for Residence 1 Year Ago |
-| **B07404<sup>†§ª</sup>** | Geographical Mobility in the Past Year (for racial iteration) for Residence 1 Year Ago |
-| **B07407<sup>§</sup>** | Geographical Mobility in the Past Year by Citizenship Status for Residence 1 Year Ago |
-| **B07408<sup>‡§</sup>** | Geographical Mobility in the Past Year by Marital Status for Residence 1 Year Ago |
-| **B07409<sup>§</sup>** | Geographical Mobility in the Past Year by Educational Attainment for Residence 1 Year Ago |
-| **B07410<sup>§</sup>** | Geographical Mobility in the Past Year by Individual Income in the Past 12 Months (In 2012 Inflation-adjusted Dollars) for Residence 1 Year Ago |
-| **B07411<sup>§</sup>** | Median Income in the Past 12 Months (In 2012 Inflation-adjusted Dollars) by Geographical Mobility in the Past Year for Residence 1 Year Ago |
-| **B07412<sup>§</sup>** | Geographical Mobility in the Past Year by Poverty Status in the Past 12 Months for Residence 1 Year Ago |
-| **B07413<sup>§</sup>** | Geographical Mobility in the Past Year by Tenure for Residence 1 Year Ago |
+| **B07201<sup>‡§</sup>** | Geographical Mobility — Current Residence--Metropolitan Statistical Area Level |
+| **B07202<sup>‡§</sup>** | Geographical Mobility — Current Residence--Micropolitan Statistical Area Level |
+| **B07203<sup>‡§</sup>** | Geographical Mobility — Current Residence--not Metropolitan or Micropolitan Statistical Area Level |
+| **B07204<sup>‡§</sup>** | Geographical Mobility — Current Residence--State, County and Place Level |
+| **B07401<sup>‡§</sup>** | Geographical Mobility by Age — Residence 1 Year Ago |
+| **B07402<sup>§</sup>** | Median Age by Geographical Mobility — Residence 1 Year Ago |
+| **B07403<sup>§</sup>** | Geographical Mobility by Sex — Residence 1 Year Ago |
+| **B07404<sup>†§ª</sup>** | Geographical Mobility (for racial iteration) — Residence 1 Year Ago |
+| **B07407<sup>§</sup>** | Geographical Mobility by Citizenship — Residence 1 Year Ago |
+| **B07408<sup>‡§</sup>** | Geographical Mobility by Marital Status — Residence 1 Year Ago |
+| **B07409<sup>§</sup>** | Geographical Mobility by Educational Attainment — Residence 1 Year Ago |
+| **B07410<sup>§</sup>** | Geographical Mobility by Individual Income — Residence 1 Year Ago |
+| **B07411<sup>§</sup>** | Median Income by Geographical Mobility — Residence 1 Year Ago |
+| **B07412<sup>§</sup>** | Geographical Mobility by Poverty Status — Residence 1 Year Ago |
+| **B07413<sup>§</sup>** | Geographical Mobility by Tenure — Residence 1 Year Ago |
 
 <sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
     * **A**: White alone
@@ -70,9 +70,9 @@ There are also a small number of tables which support analysis for different kin
 
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.
 
-<sup>§</sup>Tablulated for Puerto Rico. Add 'PR' to the table code. Column names may vary slightly from non-PR version.
+<sup>§</sup>Tabulated for Puerto Rico. Add 'PR' to the table code. Column names may vary slightly from non-PR version.
 
-<sup>ª</sup>No basic 'B' table is offered.
+<sup>ª</sup>No basic 'B' table is offered. Only racial iterations are available.
 
 # Should I use Census Reporter for this?
 
