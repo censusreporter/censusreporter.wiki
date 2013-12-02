@@ -14,12 +14,14 @@ In general, geographic mobility breaks down into these groups:
 
 These, then are broken into (in separate tables):
 
-* Age in five-year buckets, or median age
+* Age in five-year buckets
+* Median age
 * Sex
 * Race (each race is in its own table)
 * Citizenship
 * Education
-* Individual or median income
+* Individual income
+* Median income
 * Poverty status
 * Tenure, or length of time living at the same house
 
