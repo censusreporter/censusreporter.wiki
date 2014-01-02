@@ -6,7 +6,7 @@ Thinking about it this way, there are only 620 tabulations in the ACS, and over 
 
 Census Reporter tags these 500-some tabulations with one or more topics. In our [comparison builder](http://censusreporter.org/compare) interface, you can use these tags to reduce the number of tables you need to look at. 
 
-We identify tabulations with the code of the central table. These codes always begin with the letter 'B' followed
+We identify tabulations with the code of the central table. These codes always begin with the letter 'B' followed by five digits. (Some of the aforementioned technical tables have six digits.) Various notes indicate whether the table is also offered in a "collapsed" (with fewer columns), in "racial iterations" (tabulated by race and hispanic origin), or in a Puerto Rican version, for cases where the Puerto Rican Community Survey differs from the American Community Survey.
 
 The rest of this page is an index to further information about what actual data is available in the various topics.
 
