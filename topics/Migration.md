@@ -60,6 +60,7 @@ There are also a small number of tables which support analysis for different kin
 | **B07413<sup>§</sup>** | Geographical Mobility by Tenure — Residence 1 Year Ago |
 
 <sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
+
     * **A**: White alone
     * **B**: Black or African American Alone
     * **C**: American Indian and Alaska Native Alone

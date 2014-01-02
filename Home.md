@@ -4,6 +4,8 @@ At the moment, Census Reporter is exclusively focused on the [American Community
 
 Census Reporter isn't writing off a future where we integrate other data sets, but for now, we will just try to point you to them when they are a better source or the only source for data. 
 
+(The help text in this wiki will probably ultimately get integrated into CensusReporter.org but we're drafting it here while we do more design work.)
+
 ## Help us help you
 
 Census Reporter is a project by journalists for journalists. We've been asking our colleagues about what they would like to see from the beginning, and we're still listening. If you have a question about the Census, odds are good that other journalists do as well, so let us know what questions we can answer, and we'll do our best. There's a "feedback" tab on the right of the screen on all Census Reporter pages, or you can visit our [User Voice](http://censusreporter.uservoice.com/) site to contact us.
