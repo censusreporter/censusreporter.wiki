@@ -29,6 +29,7 @@
 | **B17025<sup>‡</sup>** | Poverty Status in the Past 12 Months by Nativity |
 | **B17026<sup>‡</sup>** | Ratio of Income to Poverty Level of Families in the Past 12 Months |
 <sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
+
 * **A**: White alone
 * **B**: Black or African American Alone
 * **C**: American Indian and Alaska Native Alone
@@ -41,6 +42,8 @@
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.  
 
 ## Other ACS tables referencing poverty
+
+This is probably not so helpful...?
 
 | code       | Title                                      |
 |------------|--------------------------------------------|

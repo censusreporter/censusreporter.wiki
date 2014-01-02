@@ -26,14 +26,29 @@ These are the primary family/household tabulations:
 | **B11017** | Multigenerational Households |
 
 <sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
-    * **A**: White alone
-    * **B**: Black or African American Alone
-    * **C**: American Indian and Alaska Native Alone
-    * **D**: Asian Alone
-    * **E**: Native Hawaiian and Other Pacific Isla
-    * **F**: Some Other Race Alone
-    * **G**: Two or More Races
-    * **H**: White Alone, Not Hispanic or Latino
-    * **I**: Hispanic or Latino
+
+* **A**: White alone
+* **B**: Black or African American Alone
+* **C**: American Indian and Alaska Native Alone
+* **D**: Asian Alone
+* **E**: Native Hawaiian and Other Pacific Isla
+* **F**: Some Other Race Alone
+* **G**: Two or More Races
+* **H**: White Alone, Not Hispanic or Latino
+* **I**: Hispanic or Latino
 
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code.
+
+## Householder
+
+From the ACS online glossary:
+
+    Householder: The person, or one of the people, in whose name the home is owned, being bought, or rented.
+     
+    If there is no such person present, any household member 15 years old and over can serve as the householder.
+     
+    Two types of householders are distinguished: a family householder and a nonfamily householder.
+    A family householder is a householder living with one or more people related to him or her by birth, marriage, or adoption. The householder and all people in the household related to him are family members.
+     
+    A nonfamily householder is a householder living alone or with nonrelatives only.
+ 
