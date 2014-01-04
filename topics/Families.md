@@ -4,7 +4,7 @@ The census concept of "family" is closely related to "household," so it's worth 
 
 The ACS table numbers beginning with **11** are the primary tables about Families and Households. There are 16 tabulations in this group, along with various collapsed versions and racial iterations. 
 
-If your research involves family, you may also be interested in a number of tables specifically about [[children]]. There are also several tabulations which include [family type](#family-type) as a factor. For detailed information about how the Census Bureau tabulates family data, for the ACS and other products, see the [Families and Living Arrangements](http://www.census.gov/hhes/families/) page.
+If your research involves family, you may also be interested in a number of tables specifically about [[children]]. There are also several tabulations which include [family type](Families#family-type) as a factor. For detailed information about how the Census Bureau tabulates family data, for the ACS and other products, see the [Families and Living Arrangements](http://www.census.gov/hhes/families/) page.
 
 These are the primary family/household tabulations:
 
