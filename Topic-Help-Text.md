@@ -27,7 +27,7 @@ The rest of this page is an index to further information about what actual data 
 *  [[Children]]
 *  [[Families]]
 *  [Family Type](Families#family-type)
-*  fertility
+*  [[Fertility]]
 *  [Grandparents](Seniors#grandparents)
 *  [Same-sex couples](Same Sex)
 *  marital status
