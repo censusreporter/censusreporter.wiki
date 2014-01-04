@@ -9,8 +9,6 @@ See exactly how the questions on the ACS are asked, and read why the Census bure
 * [Hispanic Origin](http://www.census.gov/acs/www/Downloads/QbyQfact/hispanic.pdf)
 * [Race](http://www.census.gov/acs/www/Downloads/QbyQfact/race.pdf)
 * [Grandparents as Caregivers](http://www.census.gov/acs/www/Downloads/QbyQfact/grandparents.pdf)
-
-
 * [Relationship](http://www.census.gov/acs/www/Downloads/QbyQfact/relationship.pdf)
 
 # Social (Population)
@@ -63,7 +61,7 @@ See exactly how the questions on the ACS are asked, and read why the Census bure
 * [Value of Property](http://www.census.gov/acs/www/Downloads/QbyQfact/value.pdf)
 
             
- # Physical (Housing)
+# Physical (Housing)
 
 * [Acreage](http://www.census.gov/acs/www/Downloads/QbyQfact/farm.pdf)
 * [Agricultural Sales](http://www.census.gov/acs/www/Downloads/QbyQfact/farm.pdf)
