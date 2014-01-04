@@ -13,15 +13,16 @@ Note: do not substitute the word 'gender' for 'sex'. Census Bureau specifically 
 | **B01003** | Total Population |
 
 <sup>†</sup>Table also available in racial iterations; add a letter **A-I** to get the racial sub-table:
-    * **A**: White alone
-    * **B**: Black or African American Alone
-    * **C**: American Indian and Alaska Native Alone
-    * **D**: Asian Alone
-    * **E**: Native Hawaiian and Other Pacific Isla
-    * **F**: Some Other Race Alone
-    * **G**: Two or More Races
-    * **H**: White Alone, Not Hispanic or Latino
-    * **I**: Hispanic or Latino
+
+* **A**: White alone
+* **B**: Black or African American Alone
+* **C**: American Indian and Alaska Native Alone
+* **D**: Asian Alone
+* **E**: Native Hawaiian and Other Pacific Isla
+* **F**: Some Other Race Alone
+* **G**: Two or More Races
+* **H**: White Alone, Not Hispanic or Latino
+* **I**: Hispanic or Latino
 <sup>‡</sup>Table also available in "collapsed" version: change "B" to "C" for table code. **Note:** There is no table **C01001**.
 
 ## Age and Sex elsewhere in the American Community Survey
