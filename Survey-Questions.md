@@ -40,13 +40,13 @@ See exactly how the questions on the ACS are asked, and read why the Census bure
 * [Class of Worker](http://www.census.gov/acs/www/Downloads/QbyQfact/worker.pdf)
 * [Food Stamps Benefit](http://www.census.gov/acs/www/Downloads/QbyQfact/food_stamp.pdf)
 * [Health Insurance Coverage](http://www.census.gov/acs/www/Downloads/QbyQfact/health_insurance.pdf)
-* <a href="http://www.census.gov/acs/www/about_the_survey/income_questions/">Income</a>
+* [Income](http://www.census.gov/acs/www/about_the_survey/income_questions/)
 * [Vehicles Available](http://www.census.gov/acs/www/Downloads/QbyQfact/vehicle.pdf)
 * [Work Status Last Year](http://www.census.gov/acs/www/Downloads/QbyQfact/work_status.pdf)
 * [Industry](http://www.census.gov/acs/www/Downloads/QbyQfact/worker.pdf)
-* <a href="http://www.census.gov/acs/www/about_the_survey/place_of_work_journey_to_work_questions/">Journey to Work</a>
+* [Journey to Work](http://www.census.gov/acs/www/about_the_survey/place_of_work_journey_to_work_questions/)
 * [Occupation](http://www.census.gov/acs/www/Downloads/QbyQfact/worker.pdf)
-* <a href="http://www.census.gov/acs/www/about_the_survey/place_of_work_journey_to_work_questions/">Place of Work</a>
+* [Place of Work](http://www.census.gov/acs/www/about_the_survey/place_of_work_journey_to_work_questions/)
 * [Labor Force Status](http://www.census.gov/acs/www/Downloads/QbyQfact/labor.pdf) 
 
 # Financial (Housing)
