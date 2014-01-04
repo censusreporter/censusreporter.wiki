@@ -29,7 +29,7 @@ The rest of this page is an index to further information about what actual data 
 *  family type
 *  fertility
 *  [Grandparents](Seniors#grandparents)
-*  [Same-sex couples](Families#same-sex-couples)
+*  [Same-sex couples](Same Sex)
 *  marital status
 *  roommates
 
@@ -52,6 +52,5 @@ The rest of this page is an index to further information about what actual data 
 *  veterans
 
 ## Other topics
-* Same-sex couples
 * A glossary?
 * Reference materials: Summary-level list, gazetteer, tallies, [code lists](http://www.census.gov/acs/www/Downloads/data_documentation/CodeLists/2012_ACS_Code_Lists.pdf), [survey changes](http://www.census.gov/acs/www/data_documentation/2012_data_product_changes/)
