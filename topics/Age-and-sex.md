@@ -18,7 +18,7 @@ Note: do not substitute the word 'gender' for 'sex'. Census Bureau specifically 
 * **B**: Black or African American Alone
 * **C**: American Indian and Alaska Native Alone
 * **D**: Asian Alone
-* **E**: Native Hawaiian and Other Pacific Isla
+* **E**: Native Hawaiian and Other Pacific Islander Alone
 * **F**: Some Other Race Alone
 * **G**: Two or More Races
 * **H**: White Alone, Not Hispanic or Latino

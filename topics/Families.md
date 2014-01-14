@@ -33,7 +33,7 @@ These are the primary family/household tabulations:
 * **B**: Black or African American Alone
 * **C**: American Indian and Alaska Native Alone
 * **D**: Asian Alone
-* **E**: Native Hawaiian and Other Pacific Isla
+* **E**: Native Hawaiian and Other Pacific Islander Alone
 * **F**: Some Other Race Alone
 * **G**: Two or More Races
 * **H**: White Alone, Not Hispanic or Latino
@@ -85,7 +85,7 @@ Because law and the Census Bureau's practice in collecting data on same-sex marr
 * **B**: Black or African American Alone
 * **C**: American Indian and Alaska Native Alone
 * **D**: Asian Alone
-* **E**: Native Hawaiian and Other Pacific Isla
+* **E**: Native Hawaiian and Other Pacific Islander Alone
 * **F**: Some Other Race Alone
 * **G**: Two or More Races
 * **H**: White Alone, Not Hispanic or Latino

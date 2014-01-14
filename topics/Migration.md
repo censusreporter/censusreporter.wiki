@@ -65,7 +65,7 @@ There are also a small number of tables which support analysis for different kin
     * **B**: Black or African American Alone
     * **C**: American Indian and Alaska Native Alone
     * **D**: Asian Alone
-    * **E**: Native Hawaiian and Other Pacific Isla
+    * **E**: Native Hawaiian and Other Pacific Islander Alone
     * **F**: Some Other Race Alone
     * **G**: Two or More Races
     * **H**: White Alone, Not Hispanic or Latino

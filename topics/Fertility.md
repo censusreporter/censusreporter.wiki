@@ -18,7 +18,7 @@ The ACS provides a few tabulations with data about women who have recently given
 * **B**: Black or African American Alone
 * **C**: American Indian and Alaska Native Alone
 * **D**: Asian Alone
-* **E**: Native Hawaiian and Other Pacific Isla
+* **E**: Native Hawaiian and Other Pacific Islander Alone
 * **F**: Some Other Race Alone
 * **G**: Two or More Races
 * **H**: White Alone, Not Hispanic or Latino
