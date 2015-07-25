@@ -5,6 +5,7 @@ Welcome! We're happy that you're interested in helping Census Reporter.
 There are a few issues in our GitHub issue tracker which we think are a decent challenge to tackle. Lorena told me there might be interest in Javascript hacking as well as python, so I've got two lists:
 
 ## Server Side (Python, maybe SQL or GIS if you're into it!)
+* [#19 Problems with apostrophes and periods in place names?](https://github.com/censusreporter/censusreporter/issues/19)
 * [#44 Create sitemap.xml for profile pages, etc.](https://github.com/censusreporter/censusreporter/issues/44)
 * [#47 XLS downloads report an error on open](https://github.com/censusreporter/censusreporter/issues/47)
 * [#109 Add links to Narrative Profiles](https://github.com/censusreporter/censusreporter/issues/109) (could also be JS)
