@@ -1,4 +1,4 @@
-# Hello, Pyladies
+# Hello, Write/Speak/Code & Pyladies
 
 Welcome! We're happy that you're interested in helping Census Reporter. 
 
