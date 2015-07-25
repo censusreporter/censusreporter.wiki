@@ -1,20 +1,27 @@
-Census Reporter is a project to make it easy for journalists to use data from the US Census Bureau.
+# Hello, Pyladies
 
-At the moment, Census Reporter is exclusively focused on the [American Community Survey (ACS)](http://www.census.gov/acs/www/), which is just one of almost a dozen Census Bureau products. We've chosen the ACS because it balances timeliness with an ability to get estimates at very local levels.
+Welcome! We're happy that you're interested in helping Census Reporter. 
 
-Census Reporter isn't writing off a future where we integrate other data sets, but for now, we will just try to point you to them when they are a better source or the only source for data. 
+There are a few issues in our GitHub issue tracker which we think are a decent challenge to tackle. Lorena told me there might be interest in Javascript hacking as well as python, so I've got two lists:
 
-(The help text in this wiki will probably ultimately get integrated into CensusReporter.org but we're drafting it here while we do more design work.)
+## Server Side (Python, maybe SQL or GIS if you're into it!)
+* [#44 Create sitemap.xml for profile pages, etc.](https://github.com/censusreporter/censusreporter/issues/44)
+* [#47 XLS downloads report an error on open](https://github.com/censusreporter/censusreporter/issues/47)
+* [#109 Add links to Narrative Profiles](https://github.com/censusreporter/censusreporter/issues/109) (could also be JS)
+* [#111 Topical help: sort "getting started" ahead of alphabetic sort](https://github.com/censusreporter/censusreporter/issues/111) 
+* [#116 Server error which should be 404](https://github.com/censusreporter/censusreporter/issues/116)
+* [#119 Geodata downloads have extraneous layers](https://github.com/censusreporter/censusreporter/issues/119)
 
-## Help us help you
+## Client Side (JS/HTML/CSS)
+* [#56 "Embed this Chart" UI should show a preview](https://github.com/censusreporter/censusreporter/issues/56)
+* [#91 Strange map flicker on feature hover in Firefox](https://github.com/censusreporter/censusreporter/issues/91)
+* [#98 don't show big map on small screens for new locate page](https://github.com/censusreporter/censusreporter/issues/98)
+* [#109 Add links to Narrative Profiles](https://github.com/censusreporter/censusreporter/issues/109) (could also be Python)
+* [#114 scroll-to-zoom for 'map' data view?](https://github.com/censusreporter/censusreporter/issues/114)
+* [#117 Removing active layer on map leaves you without anything to see](https://github.com/censusreporter/censusreporter/issues/117)
+* [#120 Find in page throws off row hightlights](https://github.com/censusreporter/censusreporter/issues/120)
 
-Census Reporter is a project by journalists for journalists. We've been asking our colleagues about what they would like to see from the beginning, and we're still listening. If you have a question about the Census, odds are good that other journalists do as well, so let us know what questions we can answer, and we'll do our best. There's a "feedback" tab on the right of the screen on all Census Reporter pages, or you can visit our [User Voice](http://censusreporter.uservoice.com/) site to contact us.
-
-## Getting Familiar with the ACS
-
-it's big, complicated, we want to make it simpler. We'll give you some idea about how the Census thinks about [[geography]] and also help translate your questions into [[topics|Topic Help Text]] that the Census Bureau uses, and connect that to the specific [[questions|Survey Questions]] they ask.
 
 
-## [[Glossary]] 
 
-(A vestige from early days. Should we still develop it out?)
+I'm here to help you get [set up for local development](https://github.com/censusreporter/censusreporter/#setting-up-for-local-development). It is a process which is sometimes a bit involved, or sometimes goes pretty quickly, depending on the state of your computer and which part of the app you want to work on.
