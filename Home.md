@@ -9,7 +9,7 @@ There are a few issues in our GitHub issue tracker which we think are a decent c
 * [#44 Create sitemap.xml for profile pages, etc.](https://github.com/censusreporter/censusreporter/issues/44)
 * [#47 XLS downloads report an error on open](https://github.com/censusreporter/censusreporter/issues/47)
 * [#109 Add links to Narrative Profiles](https://github.com/censusreporter/censusreporter/issues/109) (could also be JS)
-* [#111 Topical help: sort "getting started" ahead of alphabetic sort](https://github.com/censusreporter/censusreporter/issues/111) 
+* ~~[#111 Topical help: sort "getting started" ahead of alphabetic sort](https://github.com/censusreporter/censusreporter/issues/111)~~ 
 * [#116 Server error which should be 404](https://github.com/censusreporter/censusreporter/issues/116)
 * [#119 Geodata downloads have extraneous layers](https://github.com/censusreporter/censusreporter/issues/119)
 
